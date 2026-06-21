@@ -1,0 +1,28 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Java Basics",
+      "description": "Learn Java from scratch",
+      "duration": "4 weeks"
+    },
+    {
+      "id": 2,
+      "name": "Vue Fundamentals",
+      "description": "Learn Vue 3 basics",
+      "duration": "3 weeks"
+    },
+    {
+      "id": 3,
+      "name": "Database Systems",
+      "description": "Learn SQL and DBMS",
+      "duration": "5 weeks"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "role": "Student"
+  }
+}

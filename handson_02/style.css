@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#1f4e79;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.site-title{
+    font-size:clamp(1.5rem,3vw,2.5rem);
+}
+
+.menu-toggle{
+    display:block;
+    color:white;
+    font-weight:bold;
+}
+
+nav{
+    display:none;
+}
+
+#hero{
+    min-height:40vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:60px 20px;
+    background:white;
+}
+
+#hero button{
+    padding:12px 24px;
+    border:2px solid #1f4e79;
+    background:#1f4e79;
+    color:white;
+    border-radius:5px;
+}
+
+#stats-bar{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin:20px;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.stat-item{
+    text-align:center;
+}
+
+.course-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+    padding:20px;
+}
+
+.course-card{
+    background:white;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    min-height:200px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@media (min-width:768px){
+
+    .menu-toggle{
+        display:none;
+    }
+
+    nav{
+        display:block;
+    }
+
+    nav ul{
+        list-style:none;
+        display:flex;
+        gap:20px;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    #stats-bar{
+        flex-direction:row;
+        justify-content:space-around;
+    }
+
+    .course-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (min-width:1024px){
+
+    #hero{
+        padding:100px 20px;
+    }
+
+    .course-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
